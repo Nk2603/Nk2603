@@ -79,13 +79,12 @@
 
 ![](https://github-readme-stats.vercel.app/api?username=Nk2603&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Nk2603&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nk2603theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nk2603&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## **CONNECT WITH ME**:
 
 
-[![Bluesky](https://img.shields.io/badge/Bluesky-Follow-blue?style=for-the-badge&logo=bluesky)](https://bsky.app/profile/sapna06.bsky.social)
-<a href="https://bsky.app/profile/sapna06.bsky.social" target="_blank"> 
+
 <a href="https://www.linkedin.com/in/nisha-kumari-3b453928a/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn Connect">
 </a>
